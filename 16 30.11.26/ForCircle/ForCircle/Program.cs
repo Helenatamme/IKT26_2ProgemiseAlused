@@ -10,14 +10,6 @@
             double thickness = 0.4;
             char symbol = '*';
 
-            double raadius2 = double.Parse(Console.ReadLine());
-            double pindala2 = Math.PI * (raadius2 * raadius2);
-            double ümbermõõt2 = 2 * Math.PI* raadius2;
-
-            Console.WriteLine("Ringi pindala: " + pindala2);
-            Console.WriteLine("Ringi ümbermõõt: " + ümbermõõt2);
-
-
             do
             {
                 Console.WriteLine("Enter radius: ");
@@ -46,6 +38,11 @@
                 }
                 Console.WriteLine();
             }
+            double pindala = Math.PI * (radius * radius);
+            double ümbermõõt = 2 * Math.PI * radius;
+
+            Console.WriteLine("Ringi pindala: " + pindala);
+            Console.WriteLine("Ringi ümbermõõt: " + ümbermõõt);
         }
     }
 }
